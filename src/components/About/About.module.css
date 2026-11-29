@@ -278,37 +278,25 @@
 }
 
 .title {
-  display: flex;
-  align-items: baseline;
-  gap: 0.28em;
+  display: block;
   margin: 0 0 clamp(0.6rem, 1.8svh, 1.1rem);
   font-family: var(--font-display-gagalin);
-  font-size: clamp(2.6rem, min(6.4vw, 11svh), 6rem);
   font-weight: normal;
+  font-size: clamp(2.6rem, min(6.4vw, 11svh), 6rem);
   line-height: 0.92;
   text-transform: uppercase;
   color: var(--concrete-cream);
 }
 
 .accent {
+  display: block;
   position: relative;
-  display: inline-block;
   color: var(--hazard-orange);
   transform: skewX(-9deg) rotate(-3deg) translateX(calc((1 - var(--enter)) * 140px));
 }
 
-/* coretan marker di bawah "ME" */
-.accent::after {
-  content: '';
-  position: absolute;
-  left: -4%;
-  right: -6%;
-  bottom: -0.12em;
-  height: 0.16em;
-  background: var(--hazard-orange);
-  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 10'%3E%3Cpath d='M2 6 Q12 0 22 6 T42 6 T62 6 T82 6 T102 6 T122 6 T142 6 T158 5' fill='none' stroke='%23000' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat center / 100% 100%;
-  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 10'%3E%3Cpath d='M2 6 Q12 0 22 6 T42 6 T62 6 T82 6 T102 6 T122 6 T142 6 T158 5' fill='none' stroke='%23000' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat center / 100% 100%;
-}
+
+
 
 .intro {
   max-width: 48ch;
