@@ -174,8 +174,7 @@ const About = () => {
             </h2>
 
             <p className={styles.intro}>
-              A journey shaped by <strong>curiosity, discussions,</strong> and a <strong>constant</strong> desire to
-              learn. Here&rsquo;s a story of how I got here and where I&rsquo;m headed next.
+             A little art. <strong>A little chaos.</strong> A lot of curiosity.
             </p>
 
             <ol className={styles.steps}>
