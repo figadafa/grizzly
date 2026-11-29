@@ -17,7 +17,7 @@ const Hero = () => {
       <div className={styles.container}>
         <div className={styles.content}>
           <div className={styles.textColumn}>
-            <h2 data-zoom-target className={styles.headline}>
+            <h1 data-zoom-target className={styles.headline}>
               <span className={styles.builtThrough}>
                 BUILT THROUGH
                 <img src={headlineSplatter} alt="" className={styles.headlineSplatter} />
@@ -26,7 +26,7 @@ const Hero = () => {
                 <span className={styles.f}>F</span>
                 <span className={styles.riction}>RICTION.</span>
               </span>
-            </h2>
+            </h1>
             
             <p className={styles.supportingCopy}>
               Building digital experiences with logic, curiosity, and creativity.
