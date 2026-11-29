@@ -169,8 +169,8 @@ const About = () => {
           {/* ===== KANAN: judul + langkah 01 / 02 / 03 ===== */}
           <div className={styles.content}>
             <h2 id="about-title" className={styles.title}>
-              <span>About</span>
-              <span className={styles.accent}>Me</span>
+              <span>More Than</span>
+              <span className={styles.accent}>Just Code</span>
             </h2>
 
             <p className={styles.intro}>
