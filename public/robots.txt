@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://figadafa.me/sitemap.xml
+Sitemap: https://figadaffa.my.id/sitemap.xml
