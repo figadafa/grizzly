@@ -63,4 +63,15 @@ export const PROJECTS = [
     href: 'https://github.com/figadafa/web-porto',
     placeholder: false,
   },
+   {
+  id: 'project-07',
+  title: 'Lost & Found System',
+  type: 'UI/UX Design · Human-Computer Interaction',
+  role: 'UI/UX Designer & Researcher (Team)',
+  year: '2025',
+  image: '/images/lostfound-thumb.png',
+  alt: 'Figma UI design for a lost-and-found system, created as a team project in a Human-Computer Interaction course',
+  href: 'https://www.figma.com/design/mKgcsTs0720TVGCvRekixp/Lost---Found-UMM?node-id=0-1&t=ZIvK1UsrGgGCMi1m-1X', // ganti dengan link Figma kamu, atau null
+  placeholder: false,
+},
 ];
