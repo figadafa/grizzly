@@ -25,7 +25,7 @@ export const PROJECTS = [
   },
   {
     id: 'project-02',
-    title: 'Lembar Sewa E-bookLembar — Library Rental System',
+    title: 'Lembar Sewa E-book',
     type: 'Full-Stack Web (PHP OOP)',
     role: 'Backend Developer · Fitur Perpanjangan Sewa',
     year: '2026',
